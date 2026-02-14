@@ -1,0 +1,5 @@
+{
+  "name": "License Plate Reconstructor",
+  "description": "A professional tool to visually reconstruct license plates based on structured parameters for reference and identification purposes. Generate realistic, front-facing license plate images using advanced AI.",
+  "requestFramePermissions": []
+}
